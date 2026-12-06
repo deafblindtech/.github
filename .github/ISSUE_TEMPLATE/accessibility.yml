@@ -1,0 +1,120 @@
+name: Accessibility issue
+description: Tell us about something in a DeafBlind Tech project that doesn't work with how you read, navigate or communicate.
+title: "[a11y]: "
+labels: ["accessibility"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for telling us about an accessibility problem. Reports like yours help us make this site work for everyone.
+
+        Share only what you are comfortable sharing. Partial reports are still useful. Only the first box is required. You don't need to tell us about any disability or diagnosis.
+
+        If you'd rather not use GitHub, you can email us instead. The address is in our [accessibility policy](https://github.com/deafblindtech/.github/blob/main/ACCESSIBILITY.md#reporting-accessibility-issues).
+
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened?
+      description: In your own words, what were you trying to do, and what went wrong?
+      placeholder: "Example: My braille display showed the whole menu on one line, and I couldn't tell where the main content started."
+    validations:
+      required: true
+
+  - type: input
+    id: page-url
+    attributes:
+      label: Where did it happen?
+      description: The page address, screen, feature or device where you had the problem.
+      placeholder: "https://deafblindtech.github.io/projects/"
+    validations:
+      required: false
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect to happen?
+    validations:
+      required: false
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: How can we see the problem ourselves?
+      placeholder: |
+        1. Go to ...
+        2. Press Tab to move to ...
+        3. ...
+    validations:
+      required: false
+
+  - type: input
+    id: assistive-tech
+    attributes:
+      label: Assistive technology and version
+      description: Which screen reader, braille display, magnifier or other tools were you using?
+      placeholder: "JAWS 2026 with a Focus 40 braille display, VoiceOver on iOS 19, ZoomText, Windows contrast theme"
+    validations:
+      required: false
+
+  - type: input
+    id: os-browser
+    attributes:
+      label: Device, operating system and browser
+      placeholder: "Windows 11 with Chrome, iPhone with Safari"
+    validations:
+      required: false
+
+  - type: textarea
+    id: demo
+    attributes:
+      label: Screenshot, recording or braille output (optional)
+      description: Add a file or link if you have one. You don't need to.
+    validations:
+      required: false
+
+  - type: dropdown
+    id: severity
+    attributes:
+      label: How much did this affect you? (optional)
+      description: |
+        We'll adjust this when we sort reports, so don't worry about getting it exactly right.
+        - Critical: I couldn't do what I came to do.
+        - Serious: It was very hard, but I found a workaround.
+        - Moderate: It was annoying, or worked inconsistently.
+        - Minor: A small issue.
+      options:
+        - Critical
+        - Serious
+        - Moderate
+        - Minor
+        - Not sure
+    validations:
+      required: false
+
+  - type: input
+    id: wcag
+    attributes:
+      label: Related WCAG criteria (optional)
+      description: If you know which [WCAG](https://www.w3.org/TR/WCAG22/) success criteria apply, tell us. If not, we'll work it out.
+      placeholder: "2.4.7 Focus Visible"
+    validations:
+      required: false
+
+  - type: textarea
+    id: additional-context
+    attributes:
+      label: Anything else?
+      description: Workarounds you've tried, related issues, or anything else we should know.
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: code-of-conduct
+    attributes:
+      label: Code of Conduct
+      description: By submitting this issue, you agree to follow our [Code of Conduct](https://github.com/deafblindtech/.github/blob/main/CODE_OF_CONDUCT.md).
+      options:
+        - label: I agree to follow this project's Code of Conduct.
+          required: true
