@@ -50,8 +50,8 @@ If something in any of our projects doesn't work for you, please tell us. We tre
 
 You can report a problem in either of these ways:
 
-1. **On GitHub:** open an issue in the project's repository and choose the **Accessibility issue** form. If you're not sure which repository to use, use the [website repository's accessibility form](https://github.com/deafblindtech/deafblindtech.github.io/issues/new?template=accessibility.yml).
-2. **By email:** if you don't have a GitHub account, or prefer email, write to <!-- TODO: add a contact email address -->.
+1. **By email:** write to <!-- TODO: add a shared contact email address -->. This is the easiest way, and you don't need an account.
+2. **On GitHub:** if you have an account, open an issue in the project's repository and choose the **Accessibility issue** form. If you're not sure which repository to use, use the [website repository's accessibility form](https://github.com/deafblindtech/deafblindtech.github.io/issues/new?template=accessibility.yml).
 
 If you can, tell us:
 
